@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ergo Wallet Battle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stars"></div>
+  <div class="container">
+    <header>
+      <h1>⚔️ ERGO WALLET BATTLE</h1>
+      <p class="tagline">Two wallets enter. One degen wins.</p>
+    </header>
+
+    <section class="arena" id="inputArena">
+      <div class="fighter-input">
+        <label>🔴 FIGHTER 1</label>
+        <input type="text" id="wallet1" placeholder="9... Ergo address" spellcheck="false" />
+      </div>
+      <div class="vs-badge">VS</div>
+      <div class="fighter-input">
+        <label>🔵 FIGHTER 2</label>
+        <input type="text" id="wallet2" placeholder="9... Ergo address" spellcheck="false" />
+      </div>
+      <button id="battleBtn" onclick="startBattle()">⚔️ BATTLE!</button>
+    </section>
+
+    <div id="loading" class="hidden">
+      <div class="loading-text">Summoning blockchain spirits...</div>
+      <div class="loading-bar"><div class="loading-fill" id="loadingFill"></div></div>
+    </div>
+
+    <section id="battleArena" class="hidden">
+      <div class="fighters-row">
+        <div class="fighter-card" id="card1">
+          <div class="fighter-name" id="name1">Fighter 1</div>
+          <div class="fighter-avatar" id="avatar1"></div>
+          <div class="hp-bar-wrap">
+            <div class="hp-label">DEGEN HP</div>
+            <div class="hp-bar"><div class="hp-fill red-fill" id="hp1"></div></div>
+            <div class="hp-num" id="hpNum1">0</div>
+          </div>
+          <div class="stats" id="stats1"></div>
+        </div>
+
+        <div class="battle-center">
+          <div class="battle-title">⚔️</div>
+          <div id="verdict" class="verdict hidden"></div>
+        </div>
+
+        <div class="fighter-card" id="card2">
+          <div class="fighter-name" id="name2">Fighter 2</div>
+          <div class="fighter-avatar" id="avatar2"></div>
+          <div class="hp-bar-wrap">
+            <div class="hp-label">DEGEN HP</div>
+            <div class="hp-bar"><div class="hp-fill blue-fill" id="hp2"></div></div>
+            <div class="hp-num" id="hpNum2">0</div>
+          </div>
+          <div class="stats" id="stats2"></div>
+        </div>
+      </div>
+
+      <div class="battle-log" id="battleLog"></div>
+
+      <div class="score-breakdown" id="scoreBreakdown"></div>
+
+      <button class="rematch-btn" onclick="rematch()">🔄 REMATCH</button>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
