@@ -2,11 +2,7 @@
 
 ## Live Demo
 
-**[https://ad-ergo-wallet-battle-1775098193154.vercel.app](https://ad-ergo-wallet-battle-1775098193154.vercel.app)**
-
-**Two wallets enter. One degen wins.**
-
-A head-to-head Ergo wallet showdown that scores two addresses across five degen metrics and crowns a winner.
+**[https://ad-ergo-wallet-battle-1775099449847.vercel.app](https://ad-ergo-wallet-battle-1775099449847.vercel.app)**
 
 ## How It Works
 
